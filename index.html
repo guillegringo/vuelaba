@@ -2,21 +2,32 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1f3d"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Vuela"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/vuelaba/app.webmanifest"><link rel="apple-touch-icon" href="/vuelaba/icono-180.png">
 <title>Vuela · Buenos Aires en drone</title>
-<meta name="description" content="Volá un drone por toda la Ciudad de Buenos Aires: sus edificios, calles, árboles y negocios reales. Con teclado o joystick.">
-<meta property="og:title" content="Vuela · Buenos Aires en drone"><meta property="og:description" content="Toda la ciudad real, sin límites. Con teclado o joystick."><meta property="og:type" content="website"><meta property="og:image" content="https://guillegringo.github.io/vuelaba/portada.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Volá un drone por toda la Ciudad de Buenos Aires: sus edificios, calles, árboles y negocios reales. En la compu o en el celular.">
+<meta property="og:title" content="Vuela · Buenos Aires en drone"><meta property="og:description" content="Toda la ciudad real, sin límites. En la compu o en el celular."><meta property="og:type" content="website"><meta property="og:image" content="https://guillegringo.github.io/vuelaba/portada.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%2312305a'/><path d='M16 5l3 21h-6z' fill='white'/></svg>">
-  <script type="module" crossorigin src="/vuelaba/assets/index-BixEtRH1.js"></script>
-  <link rel="stylesheet" crossorigin href="/vuelaba/assets/index-BmV9JG78.css">
+  <script type="module" crossorigin src="/vuelaba/assets/index-CUt2OIEe.js"></script>
+  <link rel="stylesheet" crossorigin href="/vuelaba/assets/index-DMRgSERA.css">
 </head>
 <body>
 <canvas id="vista"></canvas>
 <div id="hud" hidden>
-  <div class="chapa" id="chapa"><div class="calle"><span id="calle"></span><b id="altura"></b></div><div class="barrio" id="barrio"></div></div>
+  <div class="ubicacion">
+    <div class="chapa" id="chapa"><div class="calle"><span id="calle"></span><b id="altura"></b></div><div class="barrio" id="barrio"></div></div>
+    <div class="datos"><div><b id="vel">0</b><span>km/h</span></div><div><b id="alt">0</b><span>m de altura</span></div></div>
+  </div>
   <div class="brujula"><canvas id="brujula" width="640" height="56"></canvas></div>
-  <div class="datos"><div><b id="vel">0</b><span>km/h</span></div><div><b id="alt">0</b><span>m de altura</span></div></div>
   <div class="estado"><span id="modo"></span><span id="cam"></span><span id="horaHud"></span></div>
+  <div id="tactil">
+    <div class="zona izq"><div class="aro"><i></i><span>Subir · girar</span></div></div>
+    <div class="zona der"><div class="aro"><i></i><span>Avanzar · costado</span></div></div>
+    <div class="arriba"><button id="tCam">Cámara</button><button id="tMenu">Menú</button></div>
+    <div class="lateral"><button id="tSube" aria-label="Inclinar la cámara hacia arriba">▲</button><button id="tBaja" aria-label="Inclinar la cámara hacia abajo">▼</button></div>
+    <button id="tTurbo" aria-pressed="false">Turbo</button>
+  </div>
   <div id="aviso" role="status"></div>
 </div>
 <div id="menu"><div class="hoja" id="hoja"></div></div>
