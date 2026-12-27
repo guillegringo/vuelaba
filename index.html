@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vuela · Buenos Aires en drone</title>
+<meta name="description" content="Volá un drone por toda la Ciudad de Buenos Aires: sus edificios, calles, árboles y negocios reales. Con teclado o joystick.">
+<meta property="og:title" content="Vuela · Buenos Aires en drone"><meta property="og:description" content="Toda la ciudad real, sin límites. Con teclado o joystick."><meta property="og:type" content="website"><meta property="og:image" content="https://guillegringo.github.io/vuelaba/portada.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%2312305a'/><path d='M16 5l3 21h-6z' fill='white'/></svg>">
+  <script type="module" crossorigin src="/vuelaba/assets/index-BixEtRH1.js"></script>
+  <link rel="stylesheet" crossorigin href="/vuelaba/assets/index-BmV9JG78.css">
+</head>
+<body>
+<canvas id="vista"></canvas>
+<div id="hud" hidden>
+  <div class="chapa" id="chapa"><div class="calle"><span id="calle"></span><b id="altura"></b></div><div class="barrio" id="barrio"></div></div>
+  <div class="brujula"><canvas id="brujula" width="640" height="56"></canvas></div>
+  <div class="datos"><div><b id="vel">0</b><span>km/h</span></div><div><b id="alt">0</b><span>m de altura</span></div></div>
+  <div class="estado"><span id="modo"></span><span id="cam"></span><span id="horaHud"></span></div>
+  <div id="aviso" role="status"></div>
+</div>
+<div id="menu"><div class="hoja" id="hoja"></div></div>
+<footer id="creditos">Edificios, calles, árboles y relieve: Buenos Aires Data, GCBA (CC BY 2.5 AR) · Lugares y barrios: © colaboradores de OpenStreetMap (ODbL) · Imágenes: Esri, Maxar, Earthstar Geographics</footer>
+</body>
+</html>
